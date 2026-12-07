@@ -5,8 +5,8 @@
 - 公開URL: https://formina-interior-work.onrender.com
 - 配置先: Render Static Site
 - ソースコード: https://github.com/mp42000/formina-interior-work
-- 主なファイル: `index.html`, `styles.css`, `app.js`, `assets/`
-- 現在の初稿: **v0.1.0**（2026-12-07）
+- 主なファイル: `index.html`, `styles.css`, `instagram.css`, `app.js`, `assets/`
+- 現在の公開版: **v0.3.0**（2026-12-07）
 
 ## バージョン管理の運用
 
@@ -28,3 +28,9 @@
 ## 備考
 
 このサイトは静的な HTML / CSS / JavaScript で構成されています。ビルド処理は不要です。
+
+## Instagramセクション
+
+公式アカウント: https://www.instagram.com/micosa_interiordesign/
+
+Instagram公式プロフィールの埋め込みを使用。ブラウザ側でブロックされた際もリンクから直接開けます。個々の「MY WORK」投稿は現在自動抽出できないため、写真と投稿URLが確認できたものから作品一覧へ追加してください。
